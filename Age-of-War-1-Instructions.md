@@ -1,0 +1,1 @@
+Age of War is a strategic game that uses only a mouse. You have to save your base against the enemies' and defeat their base. Every so often, you are able to upgrade your base and troops. You might want to save some money every so often. 
