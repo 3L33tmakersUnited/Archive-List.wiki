@@ -1,0 +1,15 @@
+- epicedufinder.org
+- nicecollege.org 
+- pleasedontblock.me 
+- amongussussybaka.org 
+- holyunblocker.church
+- lq16.democrat
+- goodsciencehelp.com 
+- goodsciencehelp.xyz
+- thiswasonlyadollar.xyz 
+- greathomeworkhelper.com
+- builtincryptominer.com
+- devioustrolling.com
+- fortniteub.xyz
+- geohelp.xyz
+- learn.gq
