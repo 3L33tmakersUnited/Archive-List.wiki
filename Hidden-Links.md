@@ -36,3 +36,4 @@
 - transparent.gq/
 - summaryedu.net/
 - degreelookup.org/
+- https://cherrybar.org/
