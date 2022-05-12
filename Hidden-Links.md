@@ -37,3 +37,13 @@
 - summaryedu.net/
 - degreelookup.org/
 - https://cherrybar.org/
+- https://ycrgv.org/
+- https://zlxrlr.org/
+- https://ofotmdxm.org/
+- https://uxvvykaf.org/
+- https://zqagifq.org/
+- https://mrbxp.org/
+- https://dnsttkh.org/
+- https://oqfeqv.org/
+- https://hsdwgj.org/
+- https://dpipf.org/
