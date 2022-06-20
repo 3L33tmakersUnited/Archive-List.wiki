@@ -47,3 +47,6 @@
 - https://oqfeqv.org/
 - https://hsdwgj.org/
 - https://dpipf.org/
+- https://thecollegeboards.org/
+- https://kcps.pw/
+- https://mathszway.com/
