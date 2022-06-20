@@ -50,3 +50,13 @@
 - https://thecollegeboards.org/
 - https://kcps.pw/
 - https://mathszway.com/
+- https://epicness.art
+- https://epicness.cf/
+- https://www.prehistoric-age.ga/
+- https://sites.google.com/view/rblockergames/about
+- https://sites.google.com/view/pblocker/home
+- www.desmos-graphing.tk
+- www.asian-geography.ga
+- www.mathtutoring.tk
+- www.prehistoricfacts.cf
+- www.prehistoricfacts.tk
