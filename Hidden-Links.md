@@ -61,3 +61,7 @@
 - www.prehistoricfacts.cf
 - www.prehistoricfacts.tk
 - https://sites.google.com/view/rublocker
+- https://sites.google.com/view/dedsec-v1/homepage?authuser=2
+- https://free-henta1.gq/
+- https://radon-gamesiscool.gq/
+- https://dedsec-v1.gq/
